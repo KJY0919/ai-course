@@ -2,11 +2,11 @@
 
 ## 15주차 제출 자료
 
-- [기획 문서](plan.txt)
-- [진행 과정](process.txt)
-- [테스트 내용 1 — 즐겨찾기 및 실제 앱 아이콘](Screenshot1.jpg)
-- [테스트 내용 2 — 교통·지도 카테고리 필터](Screenshot2.jpg)
-- [테스트 내용 3 — 홈 카테고리 및 앱 수](Screenshot3.jpg)
+- [기획 문서](<기획 문서.txt>)
+- [진행 과정](<진행 과정.txt>)
+- [테스트 내용 1 — 즐겨찾기 및 실제 앱 아이콘](<테스트 내용 1.jpg>)
+- [테스트 내용 2 — 교통·지도 카테고리 필터](<테스트 내용 2.jpg>)
+- [테스트 내용 3 — 홈 카테고리 및 앱 수](<테스트 내용 3.jpg>)
 
 [Android APK 다운로드](https://github.com/KJY0919/smart-phone/raw/refs/heads/main/downloads/AppSort.apk)
 
